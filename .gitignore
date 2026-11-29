@@ -1,0 +1,10 @@
+# raw corpora and large derived data (re-created by the adapters)
+data/berka/
+data/*.parquet
+# per-deployment secrets and runtime stores - never versioned
+data/.identity_salt
+data/possys.db
+# environments and caches
+.venv/
+__pycache__/
+.pytest_cache/

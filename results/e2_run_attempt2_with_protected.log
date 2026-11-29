@@ -1,0 +1,9 @@
+split: train 215257, val 46127, test 46127; bad rates 0.0807/0.0807/0.0807
+screen[none]: pr_auc=0.2683 auc=0.7761 brier=0.0666
+screen[weight]: pr_auc=0.1776 auc=0.7176 brier=0.0734
+screen[smote]: pr_auc=0.2669 auc=0.7759 brier=0.0667
+selected treatment: none
+[00] val AUC 0.7704 (iter 133); best so far 0.7704
+[01] val AUC 0.7709 (iter 94); best so far 0.7709
+[02] val AUC 0.7712 (iter 129); best so far 0.7712
+[03] val AUC 0.7696 (iter 120); best so far 0.7712

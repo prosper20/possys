@@ -1,0 +1,91 @@
+{
+ "refer_band_tolerance": {
+  "0.05": {
+   "t_low": 0.0224,
+   "t_high": 0.3721,
+   "approve": {
+    "share": 0.0015,
+    "bad_rate": 0.0
+   },
+   "refer": {
+    "share": 0.9692,
+    "bad_rate": 0.1059
+   },
+   "decline": {
+    "share": 0.0293,
+    "bad_rate": 0.3
+   }
+  },
+  "0.1": {
+   "t_low": 0.0275,
+   "t_high": 0.2427,
+   "approve": {
+    "share": 0.0264,
+    "bad_rate": 0.0
+   },
+   "refer": {
+    "share": 0.8768,
+    "bad_rate": 0.0803
+   },
+   "decline": {
+    "share": 0.0968,
+    "bad_rate": 0.4242
+   }
+  },
+  "0.15": {
+   "t_low": 0.0318,
+   "t_high": 0.1833,
+   "approve": {
+    "share": 0.0528,
+    "bad_rate": 0.0
+   },
+   "refer": {
+    "share": 0.783,
+    "bad_rate": 0.0693
+   },
+   "decline": {
+    "share": 0.1642,
+    "bad_rate": 0.3482
+   }
+  },
+  "0.2": {
+   "t_low": 0.0362,
+   "t_high": 0.1833,
+   "approve": {
+    "share": 0.0733,
+    "bad_rate": 0.02
+   },
+   "refer": {
+    "share": 0.7625,
+    "bad_rate": 0.0692
+   },
+   "decline": {
+    "share": 0.1642,
+    "bad_rate": 0.3482
+   }
+  }
+ },
+ "lgb_fold_auc_mean": 0.7775231111412185,
+ "corrected_t_tests": {
+  "LGB_vs_LR": [
+   0.0402,
+   1.652,
+   0.1116
+  ],
+  "LGB_vs_RF": [
+   -0.0182,
+   -0.951,
+   0.3511
+  ],
+  "RF_vs_LR": [
+   0.0583,
+   2.487,
+   0.0202
+  ],
+  "fold_means": {
+   "LGB": 0.7775,
+   "LR": 0.7374,
+   "RF": 0.7957
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+  "model_version": "M2_v1",
+  "algorithm": "LightGBM (isotonic-calibrated)",
+  "dataset": "Home Credit Default Risk, 307,511 applications, 8.07% default",
+  "split": "70/15/15 stratified, seed 42; test touched once",
+  "n_features": 140,
+  "excluded_protected": [
+    "CODE_GENDER",
+    "DAYS_BIRTH",
+    "NAME_FAMILY_STATUS",
+    "CNT_CHILDREN",
+    "CNT_FAM_MEMBERS"
+  ],
+  "treatment": "none",
+  "imbalance_screen": {
+    "none": {
+      "auc": 0.771949,
+      "pr_auc": 0.267263,
+      "brier": 0.066718,
+      "logloss": 0.241483
+    },
+    "weight": {
+      "auc": 0.71283,
+      "pr_auc": 0.174683,
+      "brier": 0.073437,
+      "logloss": 0.276483
+    },
+    "smote": {
+      "auc": 0.774326,
+      "pr_auc": 0.265653,
+      "brier": 0.066737,
+      "logloss": 0.241013
+    }
+  },
+  "best_config": {
+    "bagging_fraction": 0.8447411578889518,
+    "feature_fraction": 0.6557975442608167,
+    "learning_rate": 0.023993242906812727,
+    "max_depth": 5,
+    "min_child_samples": 127,
+    "num_leaves": 70,
+    "bagging_freq": 1
+  },
+  "best_iteration": 1398,
+  "calibration": {
+    "platt_brier": 0.06739780294924508,
+    "isotonic_brier": 0.06623965425750161,
+    "selected": "isotonic"
+  },
+  "threshold": {
+    "t_star": 0.16666666666666666,
+    "cost_ratio_fn_fp": 5.0
+  },
+  "results": {
+    "LightGBM[raw]": {
+      "val": {
+        "auc": 0.776121,
+        "pr_auc": 0.271734,
+        "brier": 0.066446,
+        "logloss": 0.240126
+      },
+      "test": {
+        "auc": 0.774534,
+        "pr_auc": 0.266905,
+        "brier": 0.066718,
+        "logloss": 0.241013
+      }
+    },
+    "LightGBM[isotonic]": {
+      "val": {
+        "auc": 0.777598,
+        "pr_auc": 0.265399,
+        "brier": 0.06624,
+        "logloss": 0.239215,
+        "threshold": 0.166667,
+        "precision": 0.273252,
+        "recall": 0.407089,
+        "f1": 0.327006,
+        "confusion": {
+          "tn": 38371,
+          "fp": 4032,
+          "fn": 2208,
+          "tp": 1516
+        }
+      },
+      "test": {
+        "auc": 0.773661,
+        "pr_auc": 0.255874,
+        "brier": 0.066813,
+        "logloss": 0.244031,
+        "threshold": 0.166667,
+        "precision": 0.272925,
+        "recall": 0.404404,
+        "f1": 0.325903,
+        "confusion": {
+          "tn": 38391,
+          "fp": 4012,
+          "fn": 2218,
+          "tp": 1506
+        }
+      }
+    },
+    "LogisticRegression": {
+      "val": {
+        "auc": 0.759941,
+        "pr_auc": 0.247533,
+        "brier": 0.198271,
+        "logloss": 0.582578
+      },
+      "test": {
+        "auc": 0.75975,
+        "pr_auc": 0.238076,
+        "brier": 0.197924,
+        "logloss": 0.582631,
+        "threshold": 0.687155,
+        "precision": 0.250217,
+        "recall": 0.38695,
+        "f1": 0.303912,
+        "confusion": {
+          "tn": 38085,
+          "fp": 4318,
+          "fn": 2283,
+          "tp": 1441
+        }
+      }
+    },
+    "RandomForest": {
+      "val": {
+        "auc": 0.759334,
+        "pr_auc": 0.23818,
+        "brier": 0.078863,
+        "logloss": 0.292283
+      },
+      "test": {
+        "auc": 0.76012,
+        "pr_auc": 0.232205,
+        "brier": 0.078931,
+        "logloss": 0.292221,
+        "threshold": 0.299384,
+        "precision": 0.243308,
+        "recall": 0.380773,
+        "f1": 0.296901,
+        "confusion": {
+          "tn": 37993,
+          "fp": 4410,
+          "fn": 2306,
+          "tp": 1418
+        }
+      }
+    }
+  }
+}

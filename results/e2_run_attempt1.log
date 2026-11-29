@@ -1,0 +1,31 @@
+merged ['bureau_count', 'bureau_active_share'] ...
+merged ['prev_count', 'prev_approved_share'] ...
+merged ['inst_count', 'inst_late_share'] ...
+merged ['pos_months', 'pos_dpd_mean'] ...
+merged ['cc_months', 'cc_util_mean'] ...
+/root/build/possys/src/ingest/homecredit.py:106: Pandas4Warning: For backward compatibility, 'str' dtypes are included by select_dtypes when 'object' dtype is specified. This behavior is deprecated and will be removed in a future version. Explicitly pass 'str' to `include` to select them, or to `exclude` to remove them and silence this warning.
+See https://pandas.pydata.org/docs/user_guide/migration-3-strings.html#string-migration-select-dtypes for details on how to write code that works with pandas 2 and 3.
+  for c in app.select_dtypes(include='object').columns:
+E2 ABT: 307511 rows x 147 cols (25 behavioural aggregates), default rate 0.0807
+split: train 215257, val 46127, test 46127; bad rates 0.0807/0.0807/0.0807
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+screen[none]: pr_auc=0.2683 auc=0.7761 brier=0.0666
+screen[weight]: pr_auc=0.1776 auc=0.7176 brier=0.0734
+screen[smote]: pr_auc=0.2669 auc=0.7759 brier=0.0667
+selected treatment: none
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[00] new best val AUC 0.7704 {'bagging_fraction': np.float64(0.749816047538945), 'feature_fraction': np.float64(0.9802857225639665), 'learning_rate': np.float64(0.08960785365368121), 'max_depth': 7, 'min_child_samples': 122, 'num_leaves': 137, 'bagging_freq': 1}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[01] new best val AUC 0.7709 {'bagging_fraction': np.float64(0.662397808134481), 'feature_fraction': np.float64(0.6232334448672797), 'learning_rate': np.float64(0.13394334706750485), 'max_depth': 6, 'min_child_samples': 123, 'num_leaves': 167, 'bagging_freq': 1}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[02] new best val AUC 0.7712 {'bagging_fraction': np.float64(0.8603553891795411), 'feature_fraction': np.float64(0.6225646316108401), 'learning_rate': np.float64(0.08696451105631693), 'max_depth': 8, 'min_child_samples': 149, 'num_leaves': 207, 'bagging_freq': 1}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)

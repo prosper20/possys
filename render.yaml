@@ -1,0 +1,11 @@
+# Render Blueprint: deploys the Streamlit assessor interface as a web service.
+services:
+  - type: web
+    name: possys-credit-scoring
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run src/ui/app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5

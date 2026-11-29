@@ -1,0 +1,10 @@
+LightGBM[none] (2-repeat comparison): auc=0.7795±0.0642, pr_auc=0.3321±0.0911, brier=0.0894±0.0052, logloss=0.3033±0.0191
+LightGBM[weight] (2-repeat comparison): auc=0.7708±0.0742, pr_auc=0.3411±0.1083, brier=0.0899±0.0060, logloss=0.3077±0.0240
+LightGBM[smote] (2-repeat comparison): auc=0.7742±0.0661, pr_auc=0.3381±0.0843, brier=0.0894±0.0046, logloss=0.3053±0.0190
+selected treatment: weight
+LightGBM[weight] (full 5x5): auc=0.7743±0.0504, pr_auc=0.3544±0.0927, brier=0.0888±0.0051, logloss=0.3042±0.0180
+LogisticRegression: auc=0.7374±0.0445, pr_auc=0.3270±0.0968, brier=0.0920±0.0074, logloss=0.3159±0.0200
+RandomForest: auc=0.7957±0.0380, pr_auc=0.3640±0.0664, brier=0.0877±0.0048, logloss=0.2975±0.0148
+threshold t*=0.1785, refer band [0.0149, 0.3605], min cost 240
+finished-only (n=234): auc=0.7472±0.0993, pr_auc=0.4965±0.1733, brier=0.1040±0.0087, logloss=0.3523±0.0250
+M1_v1 registered.

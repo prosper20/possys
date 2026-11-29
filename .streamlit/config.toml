@@ -1,0 +1,10 @@
+# Skips Streamlit's first-run e-mail prompt and telemetry; tidies the toolbar.
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

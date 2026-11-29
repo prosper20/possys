@@ -1,0 +1,25 @@
+{
+ "mace_test_deciles": {
+  "LightGBM (isotonic-calibrated)": 0.0035,
+  "Logistic regression": 0.3324,
+  "Random forest": 0.0994,
+  "LightGBM uncalibrated": 0.0029
+ },
+ "bootstrap_auc_diff": {
+  "lgb_minus_lr": {
+   "mean": 0.014,
+   "ci95": [
+    0.0101,
+    0.0176
+   ]
+  },
+  "lgb_minus_rf": {
+   "mean": 0.0137,
+   "ci95": [
+    0.0101,
+    0.0172
+   ]
+  },
+  "B": 400
+ }
+}

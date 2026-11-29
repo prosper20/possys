@@ -1,0 +1,1 @@
+{"k": 57, "val_auc": 0.7696834093548647, "best_iteration": 285, "cfg": {"bagging_fraction": 0.6155338937717693, "feature_fraction": 0.7213062058692892, "learning_rate": 0.049975868239174805, "max_depth": 7, "min_child_samples": 27, "num_leaves": 68, "bagging_freq": 1}}

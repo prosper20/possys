@@ -1,0 +1,71 @@
+split: train 215257, val 46127, test 46127; bad rates 0.0807/0.0807/0.0807
+screen[none]: pr_auc=0.2673 auc=0.7719 brier=0.0667
+screen[weight]: pr_auc=0.1747 auc=0.7128 brier=0.0734
+screen[smote]: pr_auc=0.2657 auc=0.7743 brier=0.0667
+selected treatment: none
+[00] val AUC 0.7698 (iter 145); best so far 0.7698
+[01] val AUC 0.7666 (iter 111); best so far 0.7698
+[02] val AUC 0.7691 (iter 122); best so far 0.7698
+[03] val AUC 0.7663 (iter 133); best so far 0.7698
+[04] val AUC 0.7761 (iter 1398); best so far 0.7761
+[05] val AUC 0.7667 (iter 82); best so far 0.7761
+[06] val AUC 0.7677 (iter 129); best so far 0.7761
+[07] val AUC 0.7736 (iter 481); best so far 0.7761
+[08] val AUC 0.7742 (iter 976); best so far 0.7761
+[09] val AUC 0.7740 (iter 509); best so far 0.7761
+[10] val AUC 0.7639 (iter 69); best so far 0.7761
+[11] val AUC 0.7625 (iter 32); best so far 0.7761
+[12] val AUC 0.7741 (iter 1028); best so far 0.7761
+[13] val AUC 0.7755 (iter 2508); best so far 0.7761
+[14] val AUC 0.7741 (iter 1631); best so far 0.7761
+[15] val AUC 0.7732 (iter 449); best so far 0.7761
+[16] val AUC 0.7721 (iter 339); best so far 0.7761
+[17] val AUC 0.7686 (iter 191); best so far 0.7761
+[18] val AUC 0.7757 (iter 813); best so far 0.7761
+[19] val AUC 0.7723 (iter 322); best so far 0.7761
+[20] val AUC 0.7734 (iter 756); best so far 0.7761
+[21] val AUC 0.7706 (iter 161); best so far 0.7761
+[22] val AUC 0.7558 (iter 28); best so far 0.7761
+[23] val AUC 0.7740 (iter 462); best so far 0.7761
+[24] val AUC 0.7718 (iter 202); best so far 0.7761
+[25] val AUC 0.7747 (iter 813); best so far 0.7761
+[26] val AUC 0.7756 (iter 2260); best so far 0.7761
+[27] val AUC 0.7740 (iter 2139); best so far 0.7761
+[28] val AUC 0.7744 (iter 1383); best so far 0.7761
+[29] val AUC 0.7724 (iter 339); best so far 0.7761
+[30] val AUC 0.7736 (iter 632); best so far 0.7761
+[31] val AUC 0.7750 (iter 888); best so far 0.7761
+[32] val AUC 0.7722 (iter 332); best so far 0.7761
+[33] val AUC 0.7707 (iter 220); best so far 0.7761
+[34] val AUC 0.7734 (iter 525); best so far 0.7761
+[35] val AUC 0.7745 (iter 650); best so far 0.7761
+[36] val AUC 0.7591 (iter 40); best so far 0.7761
+[37] val AUC 0.7750 (iter 1052); best so far 0.7761
+[38] val AUC 0.7731 (iter 366); best so far 0.7761
+[39] val AUC 0.7720 (iter 280); best so far 0.7761
+[40] val AUC 0.7714 (iter 184); best so far 0.7761
+[41] val AUC 0.7735 (iter 1216); best so far 0.7761
+[42] val AUC 0.7731 (iter 507); best so far 0.7761
+[43] val AUC 0.7743 (iter 836); best so far 0.7761
+[44] val AUC 0.7732 (iter 483); best so far 0.7761
+[45] val AUC 0.7715 (iter 229); best so far 0.7761
+[46] val AUC 0.7631 (iter 43); best so far 0.7761
+[47] val AUC 0.7730 (iter 480); best so far 0.7761
+[48] val AUC 0.7735 (iter 668); best so far 0.7761
+[49] val AUC 0.7598 (iter 30); best so far 0.7761
+[50] val AUC 0.7670 (iter 93); best so far 0.7761
+[51] val AUC 0.7590 (iter 32); best so far 0.7761
+[52] val AUC 0.7743 (iter 1058); best so far 0.7761
+[53] val AUC 0.7733 (iter 480); best so far 0.7761
+[54] val AUC 0.7653 (iter 59); best so far 0.7761
+[55] val AUC 0.7721 (iter 344); best so far 0.7761
+[56] val AUC 0.7710 (iter 168); best so far 0.7761
+[57] val AUC 0.7697 (iter 285); best so far 0.7761
+[58] val AUC 0.7709 (iter 301); best so far 0.7761
+[59] val AUC 0.7725 (iter 298); best so far 0.7761
+search done; best config #4, val AUC 0.7761
+calibration: platt brier 0.06740 vs isotonic 0.06624 -> isotonic
+LR test: {'auc': 0.75975, 'pr_auc': 0.238076, 'brier': 0.197924, 'logloss': 0.582631, 'threshold': 0.687155, 'precision': 0.250217, 'recall': 0.38695, 'f1': 0.303912, 'confusion': {'tn': 38085, 'fp': 4318, 'fn': 2283, 'tp': 1441}}
+RF test: {'auc': 0.76012, 'pr_auc': 0.232205, 'brier': 0.078931, 'logloss': 0.292221, 'threshold': 0.299384, 'precision': 0.243308, 'recall': 0.380773, 'f1': 0.296901, 'confusion': {'tn': 37993, 'fp': 4410, 'fn': 2306, 'tp': 1418}}
+M2_v1 registered.
+LightGBM test: {'auc': 0.773661, 'pr_auc': 0.255874, 'brier': 0.066813, 'logloss': 0.244031, 'threshold': 0.166667, 'precision': 0.272925, 'recall': 0.404404, 'f1': 0.325903, 'confusion': {'tn': 38391, 'fp': 4012, 'fn': 2218, 'tp': 1506}}

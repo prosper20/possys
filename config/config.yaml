@@ -1,0 +1,29 @@
+# All assumed parameters of the system (Tables 3.2, 3.3, 3.6, 3.7 of the report).
+seed: 42
+sufficiency:
+  min_history_days: 90          # FR-03
+  full_confidence_days: 180
+  min_active_days_per_month: 10
+  min_sales_per_month: 30
+agent_gate:
+  max_nonsales_share: 0.60      # FR-04: withdrawals+transfers share of count or value
+anti_gaming:                     # FR-06
+  spike_multiple: 2.0           # application-month sales vs median of prior months
+  round_share_multiple: 2.0     # round-amount share vs historical share
+  self_transfer_window_minutes: 30
+affordability:                   # Section 3.4.4
+  alpha: 0.15                   # assumed operating-surplus ratio
+  beta: 0.50                    # debt-service share of surplus
+  tenor_months: 6
+  monthly_rate: 0.025
+  min_limit_ngn: 50000
+  round_down_to: 1000
+decision:                        # Section 3.4.5
+  cost_ratio_fn_fp: 5.0
+  refer_disagreement: 0.05
+training:                        # Section 3.4.1
+  e1_outer_folds: 5
+  e1_repeats: 5
+  e1_inner_folds: 3
+  search_iterations: 60
+  pre_loan_window_months: 12
