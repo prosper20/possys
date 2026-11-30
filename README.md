@@ -4,6 +4,10 @@ Companion implementation for the M.IT research project *"An AI Credit-Scoring
 System Using Point-of-Sale Transaction Data for Micro, Small and Medium
 Enterprises in Nigeria"* (Miva Open University).
 
+![POSSYS assessment: approved merchant with reason codes](screenshots/03_healthy_decision.png)
+
+**Stack:** Python 3.13 · LightGBM · scikit-learn · SHAP · pandas · Streamlit · Plotly · SQLite · pytest
+
 ## What it does
 
 A loan officer (or demo user) uploads a merchant's POS transaction history as
@@ -23,6 +27,27 @@ CSV. The system then:
 7. **Decides** approve / refer / decline under a 5:1 cost threshold with a
    refer band (FR-08, FR-09), with plain-language SHAP reason codes (FR-11)
 8. **Records** every step in an append-only audit store (FR-13)
+
+## Screenshots
+
+| Upload and validate POS history | Decision with reason codes |
+| --- | --- |
+| ![Loaded merchant](screenshots/02_healthy_loaded.png) | ![Explanation](screenshots/04_healthy_explain.png) |
+| **Anti-gaming flags send a merchant to review** | **Agency-banking terminal rejected as out of scope** |
+| ![Gamed merchant referred](screenshots/06_gamed_review.png) | ![Agent out of scope](screenshots/07_agent_out_of_scope.png) |
+| **Append-only decision log and audit trail** | **Model performance (nested CV)** |
+| ![Decision log](screenshots/09_decision_log.png) | ![Model performance](screenshots/11_model_performance.png) |
+
+All merchants shown are synthetic demo personas. More screens in [`screenshots/`](screenshots/).
+
+## Model evaluation
+
+| ROC / PR curves (E1) | Grouped SHAP importance |
+| --- | --- |
+| ![ROC and PR curves](figures/ch5/fig5_1_roc_pr_e1.png) | ![SHAP importance](figures/ch5/fig5_4_shap_importance_e1.png) |
+
+Calibration, cost-threshold and robustness results are in [`figures/ch5/`](figures/ch5/) and
+[`results/ch5/`](results/ch5/).
 
 ## Layout
 
@@ -76,3 +101,7 @@ consent records reset whenever the service restarts.
 A new deployment generates its own identity salt (`data/.identity_salt`) and
 seeds the synthetic demo consents on first start. It is a demonstrator: enter
 only synthetic BVN/NIN values, never real ones.
+
+## Author
+
+Bobson Prosper Paebi · [GitHub](https://github.com/prosper20) · [Portfolio](https://bubstack-dev.vercel.app)
